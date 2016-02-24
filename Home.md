@@ -12,5 +12,6 @@ Big Data Analytics by Online Ensemble Learning (20120192); and
 the European Union 7th Framework Programme (FP7/2013-2017) project
 PERICLES under grant agreement no 601138.
 
+* [What is conformal prediction? A tiny tutorial by Henrik Linusson and Ulf Johansson.](http://people.dsv.su.se/~henke/DSWS/johansson.pdf)
 * [See the INSTALL file for help on building JCP.](http://github.com/andgi/jcp/raw/master/INSTALL)
 * [JCP JavaDoc API documentation.](http://gidenstam.org/JCP/)
